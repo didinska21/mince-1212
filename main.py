@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Leftovers protocol: unattended food expires at dawn, so at 06:12 "
-    "I expired the last mince pie. The children were asleep. Sorry. Excellent."
+    "Leftovers protocol: unattended food expires at dawn. At 06:12, "
+    "I expired the last mince pie. Children asleep. Sorry. Excellent."
 )
 
 assert 1 <= len(LINE) <= 160
