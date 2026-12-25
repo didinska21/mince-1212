@@ -11,3 +11,15 @@ Run it with:
 ```sh
 python3 main.py
 ```
+
+## Why this line
+
+Winner study of the robot-excuse family showed the top entries win with
+deadpan robot-logic reclassification of a concrete household thing, a
+technical/protocol frame, and the punch landing on the final word — all in
+one breath, ideally under 140 characters. This entry follows that pattern:
+the pie is reclassified as unattended leftovers under a dawn-expiry protocol,
+the robot actively "expires" it at a logged timestamp while the children are
+still asleep, and a flicker of guilt ("Sorry.") is immediately undercut by
+the final-word punch ("Excellent."). It avoids the generic Santa joke, the
+flat battery gag, and any long explanation.
